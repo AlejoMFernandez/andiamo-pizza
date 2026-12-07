@@ -1,0 +1,540 @@
+{
+  "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+  "id": "andiamo",
+  "nombre": "Andiamo · Pizza & Café",
+  "pais": "AR",
+  "idioma": "es",
+  "modo": "demo",
+  "whatsapp": "5491131021282",
+  "instagram": "andiamopizzaycaffe",
+  "prefijoPedido": "AN",
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  },
+  "marca": {
+    "logo": "img/logo.png",
+    "logoPanel": "img/logo-claro.png",
+    "logoClaro": "img/logo-claro.png",
+    "favicon": "img/favicon.png",
+    "isotipo": "img/isotipo.svg",
+    "colores": {
+      "fondo": "#F6F2EA",
+      "superficie": "#FFFFFF",
+      "texto": "#0A2B7E",
+      "primario": "#0465DA",
+      "acento": "#D6362B",
+      "borde": "#E4DED2"
+    },
+    "fuentes": {
+      "titulos": "'Unbounded', system-ui, sans-serif",
+      "texto": "'Red Hat Text', system-ui, sans-serif",
+      "googleFonts": "",
+      "css": "css/fuentes.css"
+    },
+    "estilo": {
+      "forma": "recta",
+      "sombra": "suave",
+      "borde": "2px",
+      "mayusculas": false
+    }
+  },
+  "modulos": {
+    "carta": true,
+    "carrito": true,
+    "reservas": false,
+    "admin": true,
+    "cartaQR": true
+  },
+  "horarios": {
+    "lun": [
+      [
+        "08:30",
+        "23:30"
+      ]
+    ],
+    "mar": [
+      [
+        "08:30",
+        "23:30"
+      ]
+    ],
+    "mie": [
+      [
+        "08:30",
+        "23:30"
+      ]
+    ],
+    "jue": [
+      [
+        "08:30",
+        "23:30"
+      ]
+    ],
+    "vie": [
+      [
+        "08:30",
+        "23:30"
+      ]
+    ],
+    "sab": [
+      [
+        "08:30",
+        "23:30"
+      ]
+    ],
+    "dom": [
+      [
+        "18:00",
+        "23:30"
+      ]
+    ]
+  },
+  "pedidos": {
+    "salidas": [
+      "whatsapp",
+      "mercadopago"
+    ],
+    "tipos": [
+      "retiro",
+      "delivery"
+    ],
+    "minimo": 0,
+    "retiroHoy": {
+      "cadaMin": 15,
+      "prepMin": 20,
+      "asap": true
+    }
+  },
+  "pagos": {
+    "mercadopago": {
+      "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+      "modo": "sandbox"
+    }
+  },
+  "cartaQR": {
+    "estilo": "marca",
+    "textos": {
+      "titulo": "Nuestra carta"
+    }
+  },
+  "carta": {
+    "categorias": [
+      {
+        "id": "pizzas",
+        "nombre": "Pizzas napoletanas"
+      },
+      {
+        "id": "combos",
+        "nombre": "Combos"
+      },
+      {
+        "id": "panchos",
+        "nombre": "Panchos y sánguche"
+      },
+      {
+        "id": "entradas",
+        "nombre": "Para empezar"
+      },
+      {
+        "id": "ensaladas",
+        "nombre": "Ensaladas"
+      },
+      {
+        "id": "postres",
+        "nombre": "Postres"
+      },
+      {
+        "id": "bebidas",
+        "nombre": "Bebidas y cervezas"
+      }
+    ],
+    "productos": [
+      {
+        "id": "margarita",
+        "categoria": "pizzas",
+        "nombre": "Margarita",
+        "descripcion": "Pomodoro, mozzarella fior di latte, láminas de ajo y albahaca.",
+        "precio": 22000,
+        "foto": "img/p-margherita-240.webp",
+        "etiquetas": [
+          "casa"
+        ]
+      },
+      {
+        "id": "napo-pesto",
+        "categoria": "pizzas",
+        "nombre": "Napo y pesto",
+        "descripcion": "Pomodoro, mozzarella, tomate cherry y pesto.",
+        "precio": 23000,
+        "foto": "img/p-napo-pesto-240.webp"
+      },
+      {
+        "id": "cuatro-quesos",
+        "categoria": "pizzas",
+        "nombre": "Cuatro quesos",
+        "descripcion": "Mozzarella, provolone, queso azul, parmesano, nueces y almíbar cítrico.",
+        "precio": 26000,
+        "foto": "img/p-cuatro-quesos-240.webp",
+        "etiquetas": [
+          "casa"
+        ]
+      },
+      {
+        "id": "pera-roque",
+        "categoria": "pizzas",
+        "nombre": "Pera y roque",
+        "descripcion": "Mozzarella, queso azul y peras en almíbar.",
+        "precio": 24000,
+        "foto": "img/p-pera-roque-240.webp"
+      },
+      {
+        "id": "jamon-morron",
+        "categoria": "pizzas",
+        "nombre": "Jamón y morrón",
+        "descripcion": "Pomodoro, mozzarella, jamón cocido y morrón asado.",
+        "precio": 24500,
+        "foto": "img/p-jamon-morron-240.webp"
+      },
+      {
+        "id": "funghi",
+        "categoria": "pizzas",
+        "nombre": "Funghi",
+        "descripcion": "Mozzarella, crema de ajos, portobello, champignon, parmesano y provenzal.",
+        "precio": 26000,
+        "foto": "img/p-funghi-240.webp",
+        "etiquetas": [
+          "veggie"
+        ]
+      },
+      {
+        "id": "fuga-rellena",
+        "categoria": "pizzas",
+        "nombre": "Fuga rellena",
+        "descripcion": "Aceite de oliva, mozzarella doble, cebollas asadas, cebolla blanca con provolone flambeado y chimichurri.",
+        "precio": 28000,
+        "foto": "img/p-fugazza-240.webp",
+        "etiquetas": [
+          "veggie"
+        ]
+      },
+      {
+        "id": "crudo-verdes",
+        "categoria": "pizzas",
+        "nombre": "Crudo y verdes",
+        "descripcion": "Mozzarella, jamón crudo, tomates cherry, verdes y vinagreta de lima.",
+        "precio": 26000,
+        "foto": "img/p-crudo-verdes-240.webp"
+      },
+      {
+        "id": "polpettine",
+        "categoria": "pizzas",
+        "nombre": "Polpettine",
+        "descripcion": "Mozzarella, polpettine en su salsa, jalapeños y parmesano.",
+        "precio": 24500,
+        "foto": "img/p-polpettine-240.webp",
+        "etiquetas": [
+          "picante"
+        ]
+      },
+      {
+        "id": "pepperoni",
+        "categoria": "pizzas",
+        "nombre": "Pepperoni",
+        "descripcion": "Pomodoro, mozzarella, ricotta especiada y pepperoni.",
+        "precio": 24500,
+        "foto": "img/p-pepperoni-240.webp"
+      },
+      {
+        "id": "muzza",
+        "categoria": "pizzas",
+        "nombre": "Muzza",
+        "descripcion": "Pomodoro, mozzarella, aceitunas y orégano.",
+        "precio": 22000,
+        "foto": "img/p-muzza-240.webp",
+        "etiquetas": [
+          "veggie"
+        ]
+      },
+      {
+        "id": "morta",
+        "categoria": "pizzas",
+        "nombre": "Morta",
+        "descripcion": "Base de pesto, mozzarella, mortadela, pistachos y parmesano.",
+        "precio": 24500,
+        "foto": "img/p-morta-240.webp"
+      },
+      {
+        "id": "veggie",
+        "categoria": "pizzas",
+        "nombre": "Veggie",
+        "descripcion": "Pomodoro, mozzarella Felices las Vacas, aceitunas y orégano.",
+        "precio": 22000,
+        "etiquetas": [
+          "veggie"
+        ]
+      },
+      {
+        "id": "c-morta-faina",
+        "categoria": "combos",
+        "nombre": "Pizza morta + fainá",
+        "descripcion": "Pizza de 4 porciones con mozzarella, mortadela, parmesano, pistacho y pesto, más fainá.",
+        "precio": 25800
+      },
+      {
+        "id": "c-marga-empanadas",
+        "categoria": "combos",
+        "nombre": "Margarita + 3 empanadas",
+        "descripcion": "Pizza de 4 porciones con pomodoro, mozzarella fior di latte y albahaca, más 3 empanadas a elección.",
+        "precio": 34400
+      },
+      {
+        "id": "c-focaccia",
+        "categoria": "combos",
+        "nombre": "Focaccia mortal + bebida",
+        "descripcion": "Sándwich de focaccia con pesto, mortadela con pistachos, fior di latte y tomates confitados, más bebida.",
+        "precio": 18000
+      },
+      {
+        "id": "c-4q-muzza",
+        "categoria": "combos",
+        "nombre": "Cuatro quesos + muzza",
+        "descripcion": "Dos pizzas de 4 porciones: cuatro quesos y muzza.",
+        "precio": 39000
+      },
+      {
+        "id": "c-muzza-faina",
+        "categoria": "combos",
+        "nombre": "Muzza + 2 fainá",
+        "descripcion": "Pizza muzza con dos porciones de fainá.",
+        "precio": 22200
+      },
+      {
+        "id": "c-muzza-empanadas",
+        "categoria": "combos",
+        "nombre": "Muzza + 6 empanadas",
+        "descripcion": "Pizza muzza con 6 empanadas a elección.",
+        "precio": 41400
+      },
+      {
+        "id": "c-muzza-napo",
+        "categoria": "combos",
+        "nombre": "Muzza + napo y pesto",
+        "descripcion": "Dos pizzas: muzza y napo con pesto. 20% off.",
+        "precio": 29040
+      },
+      {
+        "id": "pancho-clasico",
+        "categoria": "panchos",
+        "nombre": "Pancho clásico",
+        "descripcion": "Pomodoro, salchicha alemana, mozzarella, pesto y albahaca.",
+        "precio": 17500
+      },
+      {
+        "id": "pepinito",
+        "categoria": "panchos",
+        "nombre": "Pepinito",
+        "descripcion": "Pomodoro, salchicha alemana, parmesano, pepinos agridulces, cilantro y salsa tártara.",
+        "precio": 17500
+      },
+      {
+        "id": "pancho-crispy",
+        "categoria": "panchos",
+        "nombre": "Pancho crispy",
+        "descripcion": "Salchicha alemana envuelta en panceta, provolone, barbacoa y cebollas crispy.",
+        "precio": 17500
+      },
+      {
+        "id": "milanesa",
+        "categoria": "panchos",
+        "nombre": "Sándwich de milanesa",
+        "descripcion": "En pan de pizza, con alioli, provoleta, tomate, lechuga y provenzal. Con papas fritas.",
+        "precio": 25000
+      },
+      {
+        "id": "faina",
+        "categoria": "entradas",
+        "nombre": "Fainá",
+        "descripcion": "",
+        "precio": 4500
+      },
+      {
+        "id": "faina-queso",
+        "categoria": "entradas",
+        "nombre": "Fainá con queso",
+        "descripcion": "Con provolone gratinado.",
+        "precio": 6500
+      },
+      {
+        "id": "focaccia-azul",
+        "categoria": "entradas",
+        "nombre": "Focaccia con queso azul",
+        "descripcion": "Porción de focaccia con dip de queso azul.",
+        "precio": 9000
+      },
+      {
+        "id": "emp-carne",
+        "categoria": "entradas",
+        "nombre": "Empanada de carne",
+        "descripcion": "Cortada a cuchillo.",
+        "precio": 4500
+      },
+      {
+        "id": "emp-jyq",
+        "categoria": "entradas",
+        "nombre": "Empanada de jamón y queso",
+        "descripcion": "",
+        "precio": 4500
+      },
+      {
+        "id": "emp-cebolla",
+        "categoria": "entradas",
+        "nombre": "Empanada de cebolla y queso",
+        "descripcion": "Mix de cebollas y queso.",
+        "precio": 4500
+      },
+      {
+        "id": "blu",
+        "categoria": "ensaladas",
+        "nombre": "Blu",
+        "descripcion": "Mix de verdes, queso azul, peras en almíbar, nueces y croutons.",
+        "precio": 16500
+      },
+      {
+        "id": "cesar",
+        "categoria": "ensaladas",
+        "nombre": "César",
+        "descripcion": "Mix de verdes, pollo, huevo, escamas de parmesano, croutons y aderezo.",
+        "precio": 16500
+      },
+      {
+        "id": "flan",
+        "categoria": "postres",
+        "nombre": "Flan",
+        "descripcion": "",
+        "precio": 11000
+      },
+      {
+        "id": "mousse",
+        "categoria": "postres",
+        "nombre": "Mousse de chocolate",
+        "descripcion": "",
+        "precio": 11500
+      },
+      {
+        "id": "agua",
+        "categoria": "bebidas",
+        "nombre": "Agua mineral",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "agua-gas",
+        "categoria": "bebidas",
+        "nombre": "Agua con gas",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "pepsi",
+        "categoria": "bebidas",
+        "nombre": "Pepsi",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "seven",
+        "categoria": "bebidas",
+        "nombre": "Seven Up",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "mirinda",
+        "categoria": "bebidas",
+        "nombre": "Mirinda",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "pomelo",
+        "categoria": "bebidas",
+        "nombre": "Paso de los Toros pomelo",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "tonica",
+        "categoria": "bebidas",
+        "nombre": "Paso de los Toros tónica",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "naranja",
+        "categoria": "bebidas",
+        "nombre": "Jugo de naranja",
+        "descripcion": "",
+        "precio": 5000
+      },
+      {
+        "id": "quilmes",
+        "categoria": "bebidas",
+        "nombre": "Quilmes lata",
+        "descripcion": "",
+        "precio": 6500
+      },
+      {
+        "id": "andes-rubia",
+        "categoria": "bebidas",
+        "nombre": "Andes rubia",
+        "descripcion": "",
+        "precio": 7000
+      },
+      {
+        "id": "andes-roja",
+        "categoria": "bebidas",
+        "nombre": "Andes roja",
+        "descripcion": "",
+        "precio": 7000
+      },
+      {
+        "id": "andes-negra",
+        "categoria": "bebidas",
+        "nombre": "Andes negra",
+        "descripcion": "",
+        "precio": 7000
+      },
+      {
+        "id": "andes-ipa",
+        "categoria": "bebidas",
+        "nombre": "Andes IPA",
+        "descripcion": "",
+        "precio": 7000
+      },
+      {
+        "id": "stella",
+        "categoria": "bebidas",
+        "nombre": "Stella Artois",
+        "descripcion": "",
+        "precio": 9000
+      },
+      {
+        "id": "corona",
+        "categoria": "bebidas",
+        "nombre": "Corona",
+        "descripcion": "",
+        "precio": 9000
+      }
+    ]
+  },
+  "textos": {
+    "tuPedido": "Tu pedido",
+    "verPedido": "Ver tu pedido",
+    "enviarPedido": "¡Andiamo!",
+    "porWhatsapp": "Mandar por WhatsApp",
+    "delivery": "Delivery (envío a coordinar)",
+    "carritoVacioSub": "Elegí una napolitana y aparece acá.",
+    "notaItem": "Aclaración (sin aceitunas, bien cocida…)"
+  }
+}
